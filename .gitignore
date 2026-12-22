@@ -3,6 +3,7 @@
 /dist/**
 !/dist/**/
 !/dist/**/*.apk
+!/dist/**/*.aab
 
 # Dependencies, caches, and test output
 node_modules/
