@@ -1,0 +1,46 @@
+# Generated build output; keep distributable APKs available in dist/
+/build/
+/dist/**
+!/dist/**/
+!/dist/**/*.apk
+
+# Dependencies, caches, and test output
+node_modules/
+**/node_modules/
+**/.gradle/
+**/.kotlin/
+coverage/
+playwright-report/
+test-results/
+
+# Android and IDE-generated files
+**/local.properties
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+.idea/
+*.iml
+*.class
+*.dex
+*.hprof
+*.aar
+*.aab
+*.ap_
+*.ipa
+
+# Signing keys and local credentials
+/keystore/
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Temporary and operating-system files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
